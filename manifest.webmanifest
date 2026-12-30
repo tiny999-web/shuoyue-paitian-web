@@ -1,0 +1,26 @@
+{
+	"name": "朔月牌谭",
+	"short_name": "朔月牌谭",
+	"description": "纸偶剧场风格的单机卡牌构筑 Roguelike",
+	"lang": "zh-CN",
+	"start_url": ".",
+	"scope": ".",
+	"display": "standalone",
+	"orientation": "portrait",
+	"theme_color": "#0b0910",
+	"background_color": "#0b0910",
+	"icons": [
+		{
+			"src": "index.icon.png",
+			"sizes": "192x192",
+			"type": "image/png",
+			"purpose": "any"
+		},
+		{
+			"src": "index.apple-touch-icon.png",
+			"sizes": "512x512",
+			"type": "image/png",
+			"purpose": "any"
+		}
+	]
+}
