@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'shuoyue-web-';
-const CACHE_VERSION = CACHE_PREFIX + 'pck4904820';
+const CACHE_VERSION = CACHE_PREFIX + 'pck5903584';
 const PRECACHE = [
 	'./',
 	'index.html',
